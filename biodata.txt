@@ -1,2 +1,4 @@
 nama : Gani Sanjaya
 kelas : 10 pplg 4
+jenis kelamin : laki-laki
+sekolah : SMK Budi Bakti ciwidey
